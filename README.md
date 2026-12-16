@@ -43,10 +43,11 @@ I file sono nella pagina **[Releases](https://github.com/Forenaki-Arch/cat-round
 
 1. Scegli nome, dispositivo e controlli. Se usi il **DualSense**, una guida ti spiega come collegarlo in Bluetooth e mostra dal vivo se è connesso.
 2. **Rosa**, la titolare, racconta cos’è successo e ti presenta **Haku** (il rosso) e **Yumi** (la bianca e nera): salutali con una carezza e riempi la loro ciotola.
-3. **Raccogli** gli articoli da terra e **rimettili sul loro scaffale**: ogni articolo ha il suo reparto (i cartelli pendono dal soffitto) e il suo cartellino, con il disegno dell’articolo.
-4. Ogni articolo sistemato vale **Zampette 🐾**: spendile in abilità (mani più capienti, cestino, carrello, calamita, robottino…), nella pappa dei gatti e nel caffè.
-5. I gatti hanno bisogno di **pappa, acqua, gioco e coccole**, e ogni tanto **rubano un articolo** e scappano: rincorrili!
-6. Si vince quando tutti i 10.000 articoli sono al loro posto.
+3. **Raccogli** gli articoli da terra (un tocco, un articolo) e **rimettili sul loro scaffale**: ogni articolo ha il suo reparto (i cartelli pendono dal soffitto) e il suo cartellino, con il disegno dell’articolo.
+4. **In mano ne tieni uno alla volta**: a destra c’è l’elenco di quello che porti, con l’articolo scelto evidenziato. Sullo scaffale va solo quello… e **si può sbagliare**: Haku o Yumi saltano sul ripiano, prendono l’articolo fuori posto e scappano a giocarci. Rincorrili!
+5. Ogni articolo sistemato vale **Zampette 🐾**, e ogni **fila completa** fa l’onda e vale un premio in più: spendile in abilità (cestino, carrello, scelta automatica, calamita, robottino…), nella pappa dei gatti e nel caffè.
+6. I gatti hanno bisogno di **pappa, acqua, gioco e coccole**.
+7. Si vince quando tutti i 10.000 articoli sono al loro posto.
 
 ## Comandi
 
@@ -54,12 +55,15 @@ I file sono nella pagina **[Releases](https://github.com/Forenaki-Arch/cat-round
 |---|---|---|---|
 | Muoversi | Levetta sinistra | WASD / frecce | Joystick a sinistra |
 | Guardarsi intorno | Levetta destra | Mouse | Trascina a destra |
-| Prendi / Sistema / Accarezza | ✕ | E / click | Pulsante grande |
-| Posa a terra l’ultimo articolo preso | R3 | G | Posa |
+| Prendi / Metti sullo scaffale / Accarezza | ✕ | E / click | Pulsante grande |
+| Articolo in mano: precedente / successivo | ◀ / ▶ | Z / X, rotellina, 1-9 | Tocca l’elenco a destra |
+| Posa a terra l’articolo in mano | R3 | G | Posa |
 | Fiuto (illumina gli articoli uguali) | △ | Q | Fiuto |
 | Accovacciati | ○ | C / Ctrl | Giù |
 | Corri | L2 / R2 | Shift | Corri |
 | Pausa e menu | Options | Esc | ❚❚ |
+
+Tutti i tasti (tastiera, mouse e controller) e la sensibilità della visuale si cambiano in *Impostazioni → Tasti e sensibilità*.
 
 ## Installazione
 
@@ -73,8 +77,12 @@ Apri il `.dmg` e trascina **Cat Roundup** nella cartella **Applicazioni**. L’a
 Apri il file `.exe`: si installa per il tuo utente (senza permessi di amministratore) e crea le icone sul desktop e nel menu Start. Se compare *"Windows ha protetto il PC"*: *Ulteriori informazioni → Esegui comunque*.
 
 ### Aggiornamenti
-All’avvio l’app controlla se c’è una versione nuova (anche dal menu *Controlla aggiornamenti…*) e ti propone di scaricarla da qui. Su Windows l’installatore aggiorna da solo e riapre il gioco; su Mac si apre il `.dmg` da trascinare in Applicazioni. Le partite salvate restano.
+L’app controlla da sola se c’è una versione nuova (all’avvio, ogni due ore e dal menu *Controlla aggiornamenti…*). Con **Aggiorna ora** salva la partita, scarica la versione nuova da qui, si aggiorna e si riapre: su Windows con l’installatore, su Mac sostituendo l’app in Applicazioni (dalla 1.4.0 in poi; con le versioni precedenti si apre il `.dmg` da trascinare in Applicazioni). Le partite salvate restano.
+
+### Salvataggi
+La partita si salva da sola. Nell’app finisce anche in un file nella cartella dati del gioco, che resta con aggiornamenti e reinstallazioni. Da *Impostazioni* puoi **salvarla su un file** e **ricaricarla** quando vuoi, anche su un altro computer, nel browser o sull’iPad.
 
 ---
 
 Il gioco funziona anche offline: niente account, niente pubblicità, le partite restano sul tuo dispositivo.
+Il codice del gioco è pubblico: **[Forenaki-Arch/cat-roundup](https://github.com/Forenaki-Arch/cat-roundup)**.
