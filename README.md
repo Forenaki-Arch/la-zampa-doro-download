@@ -21,14 +21,20 @@ I file sono nella pagina **[Releases](https://github.com/Forenaki-Arch/cat-round
 
 ## Screenshot
 
-| | |
-|---|---|
-| ![Haku e Yumi seduti tra i trasportini](screenshots/02-haku-e-yumi.jpg) | ![Una corsia con la gondola del reparto Igiene già in ordine](screenshots/03-scaffali.jpg) |
-| **Haku e Yumi** ti aspettano all’ingresso: il primo incarico è salutarli con una carezza. | **Gondole** con cartellini, miniature e barre di avanzamento per ogni sezione. |
-| ![Tavoli espositivi con ciotole e giochi](screenshots/04-tavoli.jpg) | ![L’ingresso dello Zampa d’Oro con la città fuori](screenshots/05-ingresso.jpg) |
-| **Tavoli espositivi** per Giochi e Ciotole. | Fuori dalle vetrine una **via di città** con auto e passanti. |
-| ![Comandi touch su iPad: il pulsante grande dice Sistema](screenshots/06-ipad-touch.jpg) | ![Guida per collegare il DualSense](screenshots/07-dualsense.jpg) |
-| **Comandi touch**: il pulsante grande dice cosa farà (*Prendi*, *Sistema*, *Coccole*…). | **Configurazione iniziale** con guida per collegare il DualSense. |
+<table>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/02-haku-e-yumi.jpg" alt="Haku e Yumi seduti tra i trasportini"><br><b>Haku e Yumi</b> ti aspettano all’ingresso: il primo incarico è salutarli con una carezza.</td>
+<td width="50%" valign="top"><img src="screenshots/03-scaffali.jpg" alt="Una corsia con la gondola del reparto Igiene già in ordine"><br><b>Gondole</b> con cartellini, miniature e barre di avanzamento per ogni sezione.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/04-tavoli.jpg" alt="Tavoli espositivi con ciotole e giochi"><br><b>Tavoli espositivi</b> per Giochi e Ciotole, con piano e ripiano basso.</td>
+<td width="50%" valign="top"><img src="screenshots/05-ingresso.jpg" alt="L’ingresso dello Zampa d’Oro con la città fuori"><br>Fuori dalle vetrine una <b>via di città</b> con negozi, lampioni, auto e passanti.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screenshots/06-ipad-touch.jpg" alt="Comandi touch su iPad: il pulsante grande dice Sistema"><br><b>Comandi touch</b>: il pulsante grande dice cosa farà (<i>Prendi</i>, <i>Sistema</i>, <i>Coccole</i>…). C’è anche <i>Posa</i>.</td>
+<td width="50%" valign="top"><img src="screenshots/07-dualsense.jpg" alt="Guida per collegare il DualSense"><br><b>Configurazione iniziale</b> con guida per collegare il DualSense e verifica dal vivo.</td>
+</tr>
+</table>
 
 ![Il negozio visto dall’alto](screenshots/08-pianta.jpg)
 *Il negozio visto dall’alto (senza tetto): gondole, tavoli, la cuccia al centro e la strada.*
